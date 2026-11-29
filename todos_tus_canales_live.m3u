@@ -4915,7 +4915,7 @@ http://up.kiwi:80/351921603109/34939156/1254685
 http://up.kiwi:80/351921603109/34939156/1254687
 #EXTINF:-1 tvg-name="DISNEY 05" tvg-logo="https://logos.l0.ms/fr/disney-jr.png" backup-url="http://up.kiwi:80/351921603109/34939156/297007" group-title="NUEVAS INFANTILES", 3323 DISNEY+ 05 FHD
 http://up.kiwi:80/351921603109/34939156/297002
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1522.ts" tvg-name="ESPN" tvg-logo="https://d.l0.ms/espn.png" group-title="NUEVAS DEPORTES", 3324 ESPN 4K
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/92871.ts" tvg-name="ESPN" tvg-logo="https://d.l0.ms/espn.png" group-title="NUEVAS DEPORTES", 3324 ESPN 4K
 http://solutionspremium.net:80/channel/user2620/37428848293/86822.ts
 #EXTINF:-1 tvg-name="ESPN 2 H265" tvg-logo="https://d.l0.ms/espn-2.png" group-title="NUEVAS DEPORTES", 3325 ESPN 2 FHD H265
 http://up.kiwi:80/351921603109/34939156/475
@@ -10306,7 +10306,7 @@ http://hostengine.live/movie/A12345/A12345/47674.mp4
 http://hostengine.live/movie/A12345/A12345/48333.mp4
 #EXTINF:-1 tvg-id="F128-C288633" tvg-name="24/7: ESPN 30 For 30" tvg-logo="" group-title="", 5019 24/7: ESPN 30 For 30
 http://hostengine.live/live/A12345/A12345/224099.m3u
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1522.ts" tvg-id="F128-C290320" tvg-name="4K : ESPN" tvg-logo="" group-title="", 5020 4K : ESPN
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/86822.ts" tvg-id="F128-C290320" tvg-name="4K : ESPN" tvg-logo="" group-title="", 5020 4K : ESPN
 http://hostengine.live/live/A12345/A12345/317099.m3u
 #EXTINF:-1 tvg-id="F128-C0394" tvg-name="A Brief History of Time (1991)" tvg-logo="" group-title="", 5021 A Brief History of Time (1991)
 http://hostengine.live/movie/A12345/A12345/47690.mp4
