@@ -1956,7 +1956,7 @@ http://solutionspremium.net:80/channel/user2620/37428848293/55529.ts
 http://solutionspremium.net:80/channel/user2620/37428848293/49279.ts
 #EXTINF:-1 tvg-logo="https://iptv-epg.org/images/Bi77AbrIzZZyaUvWD_ViK_P-F7NeICTqJ06utRrVetbKNAI_fB3O1Dk-ssOMwtw32NU7sIkR6inJc5qMm0WhLkRC3-rFrwyu_qfMjPGvfQ" group-title="VERIFICAR", 1849 CANAL 13 C HD | CL (CHILE)
 http://solutionspremium.net:80/channel/user2620/37428848293/38485.ts
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/870.ts" tvg-logo="https://iptv-epg.org/images/Bi77AbrIzZZyaUvWD_ViK_P-F7NeICTqJ06utRrVetbKNAI_fB3O1Dk-ssOMwtw32NU7sIkR6inJc5qMm0WhLkRC3-rFrwyu_qfMjPGvfQ" group-title="VERIFICAR", 1850 CANAL 13 HD | CL (CHILE)
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/35558.ts" tvg-logo="https://iptv-epg.org/images/Bi77AbrIzZZyaUvWD_ViK_P-F7NeICTqJ06utRrVetbKNAI_fB3O1Dk-ssOMwtw32NU7sIkR6inJc5qMm0WhLkRC3-rFrwyu_qfMjPGvfQ" group-title="VERIFICAR", 1850 CANAL 13 HD | CL (CHILE)
 http://solutionspremium.net:80/channel/user2620/37428848293/2471.ts
 #EXTINF:-1 tvg-logo="https://iptv-epg.org/images/b1Ql68iixmFoEd00ywCHBUdh3OMj53sI8QlmQVHNqpHm35tvZfadcDN0Ux1KuVGNh4URU0BgZdBSx7FQEygtcDtNphbZPM7cQYdsrMEoFbU" group-title="VERIFICAR", 1851 Teletrak | CL (CHILE)
 http://solutionspremium.net:80/channel/user2620/37428848293/878.ts
@@ -4915,7 +4915,7 @@ http://up.kiwi:80/351921603109/34939156/1254685
 http://up.kiwi:80/351921603109/34939156/1254687
 #EXTINF:-1 tvg-name="DISNEY 05" tvg-logo="https://logos.l0.ms/fr/disney-jr.png" backup-url="http://up.kiwi:80/351921603109/34939156/297007" group-title="NUEVAS INFANTILES", 3323 DISNEY+ 05 FHD
 http://up.kiwi:80/351921603109/34939156/297002
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/92871.ts" tvg-name="ESPN" tvg-logo="https://d.l0.ms/espn.png" group-title="NUEVAS DEPORTES", 3324 ESPN 4K
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1522.ts" tvg-name="ESPN" tvg-logo="https://d.l0.ms/espn.png" group-title="NUEVAS DEPORTES", 3324 ESPN 4K
 http://solutionspremium.net:80/channel/user2620/37428848293/86822.ts
 #EXTINF:-1 tvg-name="ESPN 2 H265" tvg-logo="https://d.l0.ms/espn-2.png" group-title="NUEVAS DEPORTES", 3325 ESPN 2 FHD H265
 http://up.kiwi:80/351921603109/34939156/475
