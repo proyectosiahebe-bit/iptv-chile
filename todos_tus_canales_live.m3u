@@ -2859,7 +2859,7 @@ http://vivaelbetis.neospaxy.top:8080/8711730321404202/49ad45ec9190/25125
 http://vivaelbetis.neospaxy.top:8080/8711730321404202/49ad45ec9190/5758
 #EXTINF:-1 tvg-name="ES DAZN F1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_F1.png" backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/72582.ts" group-title="NUEVAS DEPORTES", 2297 ES: (HD) DAZN F1
 http://solutionspremium.net:80/channel/user2620/37428848293/1819.ts
-#EXTINF:-1 tvg-name="ES M LIGA DE CAMPEONES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones.png" backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/32892.ts" group-title="NUEVAS DEPORTES", 2298 ES: (HD) M+ LIGA DE CAMPEONES
+#EXTINF:-1 tvg-name="ES M LIGA DE CAMPEONES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones.png" backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/18493.ts" group-title="NUEVAS DEPORTES", 2298 ES: (HD) M+ LIGA DE CAMPEONES
 http://solutionspremium.net:80/channel/user2620/37428848293/564.ts
 #EXTINF:-1 tvg-name="ES M LIGA DE CAMPEONES 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Liga_de_Campeones_2.png" backup-url="http://vivaelbetis.neospaxy.top:8080/8711730321404202/49ad45ec9190/58115" group-title="NUEVAS DEPORTES", 2299 ES: (HD) M+ LIGA DE CAMPEONES 2
 http://solutionspremium.net:80/channel/user2620/37428848293/32891.ts
@@ -10290,7 +10290,7 @@ http://181.118.155.254:8080/1054995456/Albert/4932
 http://181.118.155.254:8080/1054995456/Albert/5399
 #EXTINF:-1 tvg-id="F014-C0026" tvg-name="WARNER" tvg-logo="https://wallpaperaccess.com/full/7134142.jpg" group-title="Nacionales", 5011 WARNER
 http://181.118.155.254:8080/1054995456/Albert/5412
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1315.ts" tvg-id="F014-C0015" tvg-name="ESPN 1" tvg-logo="https://th.bing.com/th/id/OIP.zXl2FutBcDxOpgdD_x9QFwHaEK?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Nacionales", 5012 ESPN 1
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/98741.ts" tvg-id="F014-C0015" tvg-name="ESPN 1" tvg-logo="https://th.bing.com/th/id/OIP.zXl2FutBcDxOpgdD_x9QFwHaEK?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="Nacionales", 5012 ESPN 1
 http://181.118.155.254:8080/1054995456/Albert/5390
 #EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1316.ts" tvg-id="F014-C0016" tvg-name="ESPN 2" tvg-logo="" group-title="Nacionales", 5013 ESPN 2
 http://181.118.155.254:8080/1054995456/Albert/5391
@@ -10320,7 +10320,7 @@ http://go.iptvhn.net:25461/5366/53662022/1285
 http://go.iptvhn.net:25461/5366/53662022/1286
 #EXTINF:-1 tvg-id="F319-C0047" tvg-name="HBO FAMILY  HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/HBO_Family_1996.png/revision/latest?cb=20200119225232&path-prefix=es" group-title="PELICULAS", 5026 HBO FAMILY  HD
 http://go.iptvhn.net:25461/5366/53662022/1287
-#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1315.ts" tvg-id="F319-C0015" tvg-name="ESPN 1  HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnofDrZvBfFJKehHE8_SZNl_J6GYPrS0Vt5Q&s" group-title="DEPORTES HD", 5027 ESPN 1  HD
+#EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/98741.ts" tvg-id="F319-C0015" tvg-name="ESPN 1  HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnofDrZvBfFJKehHE8_SZNl_J6GYPrS0Vt5Q&s" group-title="DEPORTES HD", 5027 ESPN 1  HD
 http://go.iptvhn.net:25461/5366/53662022/836
 #EXTINF:-1 backup-url="http://solutionspremium.net:80/channel/user2620/37428848293/1316.ts" tvg-id="F319-C0016" tvg-name="ESPN 2 HD" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest/scale-to-width-down/300?cb=20130819193813" group-title="DEPORTES HD", 5028 ESPN 2 HD
 http://go.iptvhn.net:25461/5366/53662022/837
